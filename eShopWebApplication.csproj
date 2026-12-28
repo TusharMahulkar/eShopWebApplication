@@ -21,13 +21,13 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\DataLayer\SQLDataLayer.csproj" />
-  </ItemGroup>
-
-  <ItemGroup>
     <Folder Include="Logs\" />
     <Folder Include="SQLFile\" />
     <Folder Include="Properties\PublishProfiles\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DataLayer\SQLDataLayer.csproj" />
   </ItemGroup>
 
 </Project>

@@ -1,11 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.14.37628.2
+# Visual Studio Version 18
+VisualStudioVersion = 18.13.12514.329 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "eShopWebApplication", "eShopWebApplication.csproj", "{B84612F3-E303-4939-B2BD-9DF7F894F3A6}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SQLDataLayer", "..\DataLayer\SQLDataLayer.csproj", "{70F0304B-6E56-4B20-A10A-685302E4D263}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SQLDataLayer", "..\DataLayer\SQLDataLayer.csproj", "{77276225-C2EF-432A-DD66-36BD96DDA7E4}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -17,10 +17,10 @@ Global
 		{B84612F3-E303-4939-B2BD-9DF7F894F3A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B84612F3-E303-4939-B2BD-9DF7F894F3A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B84612F3-E303-4939-B2BD-9DF7F894F3A6}.Release|Any CPU.Build.0 = Release|Any CPU
-		{70F0304B-6E56-4B20-A10A-685302E4D263}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{70F0304B-6E56-4B20-A10A-685302E4D263}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{70F0304B-6E56-4B20-A10A-685302E4D263}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{70F0304B-6E56-4B20-A10A-685302E4D263}.Release|Any CPU.Build.0 = Release|Any CPU
+		{77276225-C2EF-432A-DD66-36BD96DDA7E4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77276225-C2EF-432A-DD66-36BD96DDA7E4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77276225-C2EF-432A-DD66-36BD96DDA7E4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77276225-C2EF-432A-DD66-36BD96DDA7E4}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
